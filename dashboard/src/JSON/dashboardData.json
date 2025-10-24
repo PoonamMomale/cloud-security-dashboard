@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": 1,
+          "title": "Cloud Accounts",
+          "type": "chart",
+          "data": {
+            "connected": 2,
+            "notConnected": 2
+          }
+        },
+        {
+          "id": 2,
+          "title": "Cloud Account Risk Assessment",
+          "type": "chart",
+          "data": {
+            "failed": 1689,
+            "warning": 681,
+            "notAvailable": 36,
+            "passed": 7253
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": 3,
+          "title": "Top 5 Namespace Specific Alerts",
+          "type": "empty"
+        },
+        {
+          "id": 4,
+          "title": "Workload Alerts",
+          "type": "empty"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": 5,
+          "title": "Image Risk Assessment",
+          "type": "bar",
+          "data": { "critical": 9, "high": 150 }
+        },
+        {
+          "id": 6,
+          "title": "Image Security Issues",
+          "type": "bar",
+          "data": { "critical": 2, "high": 2 }
+        }
+      ]
+    }
+  ]
+}
